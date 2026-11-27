@@ -18,6 +18,8 @@ void ehir_debug_reset_bundle_parse_count(void) { ehir_bundle_parse_count = 0; }
 #if defined(__has_include)
 # if __has_include(<runtime_abi.h>)
 #  include <runtime_abi.h>
+# elif __has_include("../../packages/core/runtime_abi.h")
+#  include "../../packages/core/runtime_abi.h"
 # else
 #  include "../core/runtime_abi.h"
 # endif

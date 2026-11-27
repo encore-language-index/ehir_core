@@ -25,7 +25,7 @@ decoding, context identities and SSA validation. Storage adapters implement
 
 Encore pins this package as a Git submodule. Clone the complete SDK with
 `git clone --recurse-submodules --branch trunk https://github.com/encore-ecosystem/encore.git`
-and edit this package under `packages/ehir-core/`. Sibling `path@` dependencies
+and edit this package under `bytecode/ehir-core/`. Sibling `path@` dependencies
 are resolved from that checkout. Encore CI tests the exact package commits
 with the compiler on all supported native targets. Published package archives
 rewrite path dependencies to exact index versions.
